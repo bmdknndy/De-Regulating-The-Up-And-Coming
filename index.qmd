@@ -1,11 +1,4 @@
 ---
-title: "Deregulating The Up & Coming"
-author: "Brady Kennedy"
-format: html
-editor: visual
----
-
----
 title: "Deregulating the Up & Coming"
 subtitle: "Financialized Gentrification & the NYC Rent‑Regulated Housing Market"
 author: "Brady Kennedy"
@@ -15,6 +8,7 @@ format:
     toc-depth: 3
     theme: cosmo
     fig-cap-location: bottom
+  pdf: default
 execute:
   echo: false
   warning: false
@@ -25,7 +19,7 @@ execute:
 
 ![](exports/figures/title.png)
 
-This project examines whether gentrification—understood as a *financialized process driven by expectations of future rent growth*—is associated with greater loss of rent‑stabilized housing in New York City.
+This policy analysis examines whether gentrification, understood as a *f*inancialized process driven by expectations of future rent growth, is associated with greater loss of rent‑stabilized housing in New York City.
 
 # The Problem: Housing Affordability in NYC
 
@@ -43,7 +37,7 @@ Persistent rent gaps between market‑rate and regulated units increase landlord
 
 ![](exports/figures/deregpathways.png)
 
-Prior to 2019, landlords could deregulate units through vacancy bonuses, high‑rent deregulation, and high‑income deregulation. Post‑2019 reforms closed many—but not all—pathways.
+Prior to 2019, landlords could deregulate units through vacancy bonuses, high‑rent deregulation, and high‑income deregulation. Post‑2019 reforms closed many, but not all, pathways.
 
 # Research Question & Design
 
